@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Innovators Portfolio - Full Stack Web Development Team">
+    <title>Innovators | Portfolio</title>
+    <!-- Use Google Fonts (Outfit) -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <!-- Main Style -->
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <div id="noise-overlay"></div>
+    <div id="cursor"></div>
+    
+    <nav>
+        <div class="logo">Innovators.</div>
+        <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#stack">Tech Stack</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact" class="btn">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero">
+        <div class="hero-content fade-up">
+            <h1 class="glitch" data-text="We are Innovators">We are Innovators</h1>
+            <p class="subtitle">A full-stack development team turning ideas into rich interactive web experiences.</p>
+            <a href="#projects" class="btn primary-btn glow-btn">View Our Work</a>
+        </div>
+        <div class="scroll-indicator fade-up" style="animation-delay: 0.5s;">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+            <p>Scroll Down</p>
+        </div>
+    </section>
+
+    <!-- Tech Stack Section -->
+    <section id="stack">
+        <div class="section-header fade-up">
+            <h2>Tech Stack</h2>
+            <p>(Hover or interact to reveal)</p>
+        </div>
+        <div class="stack-grid">
+            <div class="stack-card glassmorphism float-item fade-up" style="transition-delay: 0.1s;">
+                <h3>Frontend</h3>
+                <p>React, Next.js, Vite, Tailwind CSS, Framer Motion, Vanilla JS</p>
+                <div class="card-glow"></div>
+            </div>
+            <div class="stack-card glassmorphism float-item fade-up" style="transition-delay: 0.2s;">
+                <h3>Backend</h3>
+                <p>Node.js, Express, Python, Flask, Django</p>
+                <div class="card-glow"></div>
+            </div>
+            <div class="stack-card glassmorphism float-item fade-up" style="transition-delay: 0.3s;">
+                <h3>Database</h3>
+                <p>MongoDB, PostgreSQL, Azure Cosmos DB, MSSQL</p>
+                <div class="card-glow"></div>
+            </div>
+            <div class="stack-card glassmorphism float-item fade-up" style="transition-delay: 0.4s;">
+                <h3>DevOps</h3>
+                <p>Docker, AWS, Vercel, Render, CI/CD</p>
+                <div class="card-glow"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience">
+        <div class="section-header fade-up">
+            <h2>Experience</h2>
+            <p>Our journey as a team.</p>
+        </div>
+        <div class="timeline">
+            <div class="timeline-item fade-up">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content glassmorphism">
+                    <h3>Enterprise Solutions Delivery</h3>
+                    <p>Designed and built highly scalable internal tools and async job queues handling thousands of AI tasks daily.</p>
+                </div>
+            </div>
+            <div class="timeline-item fade-up" style="transition-delay: 0.2s;">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content glassmorphism">
+                    <h3>Full Stack Web Applications</h3>
+                    <p>Developed custom CMS platforms, automated repetitive operations, and slashed load times by optimizing media delivery pipelines.</p>
+                </div>
+            </div>
+            <div class="timeline-item fade-up" style="transition-delay: 0.3s;">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content glassmorphism">
+                    <h3>Hackathons & Rapid Prototyping</h3>
+                    <p>Winners of multiple hackathons, specializing in integrating AI digital twins and generative AI into seamless user experiences.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects">
+        <div class="section-header fade-up">
+            <h2>Projects</h2>
+            <p>Some of our best work.</p>
+        </div>
+        <div class="projects-grid">
+            <div class="project-card glassmorphism fade-up" style="transition-delay: 0.1s;">
+                <div class="project-img bg-grad-1"></div>
+                <div class="project-info">
+                    <h3>Nexus AI Platform</h3>
+                    <p>A full-stack AI platform deployed on Vercel and Render.</p>
+                </div>
+            </div>
+            <div class="project-card glassmorphism fade-up" style="transition-delay: 0.2s;">
+                <div class="project-img bg-grad-2"></div>
+                <div class="project-info">
+                    <h3>HirePath AI</h3>
+                    <p>Modern visual overhaul using glassmorphism and Azure integration.</p>
+                </div>
+            </div>
+            <div class="project-card glassmorphism fade-up" style="transition-delay: 0.3s;">
+                <div class="project-img bg-grad-3"></div>
+                <div class="project-info">
+                    <h3>AI Digital Twin</h3>
+                    <p>Complex digital twin system with secure OAuth flow and realistic avatars.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <div class="contact-box glassmorphism fade-up">
+            <h2>Let's Work Together</h2>
+            <p>Drop us a line and let's craft something amazing.</p>
+            <form id="contactForm">
+                <input type="text" placeholder="Your Name" required/>
+                <input type="email" placeholder="Your Email" required/>
+                <textarea placeholder="Message" rows="5" required></textarea>
+                <button type="submit" class="btn primary-btn w-full glow-btn">Send Message</button>
+            </form>
+            <p class="privacy-note">We'll never share your data with anyone else. Pinky promise!</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Innovators Team. All rights reserved.</p>
+    </footer>
+
+    <script type="module" src="./main.js"></script>
+</body>
+</html>
